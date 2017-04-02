@@ -5,7 +5,6 @@ About Sonic Pi
 * https://github.com/samaaron/
 * https://www.patreon.com/samaaron
 
-Related Software: <br/ >
 Other than Sonic Pi, you can also view: 
 * https://tidalclub.github.io/
 * Max
