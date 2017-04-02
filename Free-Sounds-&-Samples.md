@@ -1,3 +1,3 @@
 * https://www.freesound.org/people/Zajo/packs/3198/
-* Looperman
-
+* https://www.looperman.com/loops
+* http://www.freesfx.co.uk/
