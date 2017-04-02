@@ -1,3 +1,9 @@
+Shortcuts:
+* Stop (MacOS: CMD + S)
+* Run (MacOS: CMD + R)
+* Copy Paste (MacOS: CMD + C, CMD + V)
+* Comment / Uncomment: (MacOS: CMD + /)
+
 Scripts / Samples: 
 * https://gist.github.com/dirkjobosman
 * https://www.youtube.com/watch?v=y_jbgP5AelI
