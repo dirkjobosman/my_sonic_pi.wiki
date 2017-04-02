@@ -8,7 +8,7 @@ Coursework:
 * [Flatironschool](https://flatironschool.com/programs/online-intro-ruby-free-course/)
 * [Devcamp](https://rails.devcamp.com/course/ruby-programming)
 
-Remember: [MINSWAN](https://en.wikipedia.org/wiki/Yukihiro_Matsumoto)
+Remember: [MINSWAN](https://en.wikipedia.org/wiki/Yukihiro_Matsumoto)!
 
 
 
