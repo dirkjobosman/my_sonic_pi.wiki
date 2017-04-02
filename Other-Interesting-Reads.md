@@ -8,3 +8,4 @@
 * https://rbnrpi.wordpress.com/2016/08/30/gotchas-when-converting-midi-to-sonic-pi/
 * https://rbnrpi.wordpress.com/2016/04/01/a-completely-different-way-to-use-sonic-pi-with-a-midi-controller/
 * http://monthlymusichackathon.org/
+* http://www.groovemechanics.com/drumatic/
