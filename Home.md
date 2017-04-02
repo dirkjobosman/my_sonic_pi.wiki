@@ -1,13 +1,12 @@
-Welcome to the my_sonic_pi wiki!
+Welcome to: my_sonic_pi wiki!
 
 About Sonic Pi
 * https://twitter.com/Sonic_Pi
 * https://github.com/samaaron/
 * https://www.patreon.com/samaaron
 
-
-Software:
-* Sonic Pi
+Related Software: <br/ >
+Other than Sonic Pi, you can also view: 
 * https://tidalclub.github.io/
 * Max
 * https://earsketch.gatech.edu/landing/#/
