@@ -48,15 +48,15 @@ Scripts / Samples:
 * https://d3-spectrum.herokuapp.com/?src=https%3A%2F%2Fsoundcloud.com%2Fnanomancer%2Fsets%2Fsonic-pi-rhythm-generator
 
 Reading Chords & Notes
-* http://sonic-pi.mehackit.org/exercises/en/09-keys-chords-and-scales/01-piano.html
+* http://sonic-pi.mehackit.org/exercises/en/01-introduction/02-play-a-melody.html
 * http://sonic-pi.mehackit.org/exercises/en/04-generate-sounds/02-tick.html
+* http://sonic-pi.mehackit.org/exercises/en/09-keys-chords-and-scales/01-piano.html
 * http://sonic-pi.mehackit.org/exercises/en/11-templates/08-acid-house.html
 * http://sonic-pi.mehackit.org/exercises/en/10-cheatsheet/01-cheatsheet.html
-* http://sonic-pi.mehackit.org/exercises/en/01-introduction/02-play-a-melody.html
 
-More Advanced / Algos: 
+
+More Advanced Music Algorithms: 
 * https://www.xavierriley.co.uk/neutron-accelerators-and-drum-machines-with-sonic-pi/
 * http://minikanren.org/fox_diss.pdf
 * https://medium.com/@thi.ng/the-jacob-s-ladder-of-coding-4b12477a26c1
-* https://www.xavierriley.co.uk/neutron-accelerators-and-drum-machines-with-sonic-pi/
-* http://www.groovemechanics.com/drumatic/#
+
