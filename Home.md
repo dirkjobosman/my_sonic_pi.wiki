@@ -7,5 +7,6 @@ About Sonic Pi
 
 Other than Sonic Pi, you can also view: 
 * https://tidalclub.github.io/
-* Max
 * https://earsketch.gatech.edu/landing/#/
+* https://cycling74.com/products/max/#.WOFUmBJ97-Y
+
