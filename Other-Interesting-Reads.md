@@ -1,0 +1,10 @@
+* http://www.quasecinema.org/sonicpi-MIDI_en.html
+* https://forum.freecodecamp.com/t/musician-programmers/12442/32
+* https://player.fm/featured/music
+* https://www.liveedu.tv/samaaron/R8jDO-live-coding-w-sonic-pi/lMMoa-live-coding-w-sonic-pi-23/
+* http://codegolf.stackexchange.com/questions/63621/play-taps
+* http://www.rubydoc.info/github/samaaron/sonic-pi/MIDI
+* http://www.musicalgorithms.org/3.2/#play
+* https://rbnrpi.wordpress.com/2016/08/30/gotchas-when-converting-midi-to-sonic-pi/
+* https://rbnrpi.wordpress.com/2016/04/01/a-completely-different-way-to-use-sonic-pi-with-a-midi-controller/
+* http://monthlymusichackathon.org/
