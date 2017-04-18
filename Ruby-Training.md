@@ -11,6 +11,34 @@ Coursework:
 Remember: [MINSWAN](https://en.wikipedia.org/wiki/Yukihiro_Matsumoto)!
 
 
+NB URLS:
+
+Ruby
+* https://www.codecademy.com/articles/ruby-setup
+* https://www.codecademy.com/articles/ruby-command-line-argv
+* https://www.codecademy.com/articles/writing-to-file-ruby
+* https://www.codecademy.com/articles/glossary-ruby
+
+Terminal & Text Editor
+* https://www.codecademy.com/articles/command-line-interface
+* https://www.codecademy.com/articles/command-line-commands
+* https://www.codecademy.com/articles/command-line-setup
+* https://www.codecademy.com/articles/text-editors-sublime-atom
+
+Rails: 
+* https://www.codecademy.com/articles/mvc
+* [Request-Response Cycle I](https://www.codecademy.com/articles/request-response-cycle-static)
+* [Request-Response Cycle II](https://www.codecademy.com/articles/request-response-cycle-dynamic) 
+* [Request-Response Cycle III](https://www.codecademy.com/articles/request-response-cycle-forms)
+* https://www.codecademy.com/articles/standard-controller-actions
+
+Heroku (Rails Deployment):
+* https://www.codecademy.com/articles/deploy-rails-to-heroku
+
+
+Git: 
+* https://www.codecademy.com/articles/git-setup
+* https://www.codecademy.com/articles/push-to-github
 
 
 
