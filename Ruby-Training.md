@@ -28,10 +28,10 @@ Terminal & Text Editor
 Rails: 
 * https://www.codecademy.com/articles/mvc
 * Request-Response Cycle 
-  **[I](https://www.codecademy.com/articles/request-response-cycle-static)
-  **[II](https://www.codecademy.com/articles/request-response-cycle-dynamic) 
-  **[III](https://www.codecademy.com/articles/request-response-cycle-forms)
-  **[Other](http://www.rubypigeon.com/posts/examining-internals-of-rails-request-response-cycle/)
+  - [I](https://www.codecademy.com/articles/request-response-cycle-static)
+  - [II](https://www.codecademy.com/articles/request-response-cycle-dynamic) 
+  - [III](https://www.codecademy.com/articles/request-response-cycle-forms)
+  - [Other](http://www.rubypigeon.com/posts/examining-internals-of-rails-request-response-cycle/)
 * https://www.codecademy.com/articles/standard-controller-actions
 
 * Itemlist 1
