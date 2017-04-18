@@ -34,7 +34,7 @@ Rails:
   **[Other](http://www.rubypigeon.com/posts/examining-internals-of-rails-request-response-cycle/)
 * https://www.codecademy.com/articles/standard-controller-actions
 
-* Item 1
+* Itemlist 1
 * Item 2
   * Item 2a
   * Item 2b
